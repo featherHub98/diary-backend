@@ -11,6 +11,7 @@ app.use(cors())
 app.get('/', (req, res) => {
   res.json({ message: 'Server is running!' })
 })
+app.use('/', require('./controller/diaryController'))
 
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`)
